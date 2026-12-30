@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- README: added "Quick start" (tool arguments and a first run) and "Troubleshooting"
+  (each error message the plugin returns); stated the release version and the Hermes
+  requirement; noted the pytest and CI commands and `tools/sweep.py`; updated the
+  concurrency limitation to reflect the passing CI matrix on Ubuntu, macOS and Windows.
+  No code change.
+
 ## 1.0.2 (2026-11-10)
 
 Remediation release following an independent audit (299 recorded checks) and the
